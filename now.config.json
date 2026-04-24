@@ -1,0 +1,6 @@
+{
+  "scope": "x_1046545_pairwise",
+  "scopeId": "bf0163644fe44513abe7999b55dd55a5",
+  "name": "Pairwise Decision Intelligence",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
